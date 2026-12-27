@@ -1,0 +1,1 @@
+# Patent-bezpiecznik-w-automatycznych-2
